@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Boheme Floral";
+    src: url("fonts/boheme-floral.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 :root {
     --paper: #f5f0e6;
     --paper-light: #fbf9f4;
@@ -1448,7 +1456,10 @@ h6 {
 .hero h1,
 .section h2,
 .event-card h2,
-.details h2,
+.details h2 {
+    font-family: var(--floral);
+}
+
 .modal-card h2 {
     font-family: "Cinzel", Georgia, serif;
 }
