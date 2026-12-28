@@ -75,7 +75,7 @@ document.querySelector('.copy-pix').addEventListener('click', async (event) => {
 });
 
 const revealTargets = document.querySelectorAll(
-  '.welcome > *, .program > h2, .program > .program-intro, .event-card, .dress > *, .details-art, .details-copy > *, .provider-card, .gifts > *, .rsvp > *, footer > *'
+  '.welcome > *, .program > h2, .program > .program-intro, .event-card, .dress > *, .details-art, .details-copy > *, .provider-card, .gifts > *, .rsvp > *'
 );
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   revealTargets.forEach((element, index) => {
