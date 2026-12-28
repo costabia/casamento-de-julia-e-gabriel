@@ -1453,13 +1453,9 @@ h6 {
     text-transform: uppercase;
 }
 
-.hero h1,
 .section h2,
 .event-card h2,
-.details h2 {
-    font-family: var(--floral);
-}
-
+.details h2,
 .modal-card h2 {
     font-family: "Cinzel", Georgia, serif;
 }
